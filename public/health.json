@@ -4,7 +4,7 @@
  "sources": {
   "Daily Faceoff goalies": {
    "last_error": "2026-11-27T17:00:28+00:00",
-   "last_ok": "2026-11-30T19:27:39+00:00",
+   "last_ok": "2026-12-01T11:43:22+00:00",
    "status": "ok"
   },
   "Daily Faceoff lines": {
@@ -13,7 +13,7 @@
    "status": "error"
   },
   "NHL schedule": {
-   "last_ok": "2026-11-30T19:27:38+00:00",
+   "last_ok": "2026-12-01T11:43:22+00:00",
    "status": "ok"
   }
  }
